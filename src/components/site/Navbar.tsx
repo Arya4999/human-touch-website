@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { CompassRose, Helm, MapIcon, SmallCompass, Skull, Chest, Spyglass } from "./icons";
+import logoMark from "@/assets/innotech-logo-mark.png.asset.json";
+import { Helm, MapIcon, SmallCompass, Skull, Chest, Spyglass } from "./icons";
 
 const links = [
   { id: "home", label: "Home", Icon: Helm },
@@ -31,16 +32,12 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const idx = links.findIndex((l) => l.id === active);
 
   return (
     <header className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-500 ${scrolled ? "wood border-gold/40" : "border-transparent bg-background/30"}`}>
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
         <a href="#home" className="group flex min-w-0 items-center gap-3">
-          <CompassRose
-            className="h-9 w-9 shrink-0 text-gold transition-transform duration-700 group-hover:rotate-45"
-            style={{ transform: `rotate(${idx * 60}deg)` }}
-          />
+          <img src={logoMark.url} alt="InnoTech logo" className="h-10 w-10 shrink-0 object-contain transition-transform duration-700 group-hover:rotate-12" />
           <span className="truncate font-heading text-lg font-bold tracking-[0.18em] text-foreground">
             INNOTECH <span className="text-gold">CLUB</span>
           </span>

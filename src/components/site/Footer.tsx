@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
-import { CompassRose } from "./icons";
+import logo from "@/assets/innotech-logo.jpg.asset.json";
 
 export function Footer() {
   const [show, setShow] = useState(false);
@@ -12,9 +12,8 @@ export function Footer() {
   return (
     <footer className="wood border-t border-gold/30 py-12">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-4 text-center sm:px-6">
-        <CompassRose className="h-12 w-12 text-gold" />
-        <p className="font-heading tracking-[0.25em] text-foreground">INNOTECH CLUB</p>
-        <p className="text-sm text-muted-foreground">Room 214, Innovation Block · Meets every Friday, 5 PM</p>
+        <img src={logo.url} alt="InnoTech — Pioneering Tomorrow's Tech Today" loading="lazy" className="h-32 w-auto" />
+        <p className="text-sm text-muted-foreground">CSE Department · GIET, Rayagada, Odisha</p>
         <div className="gold-rule w-48" />
         <p className="font-ui text-xs text-muted-foreground">© 2026 InnoTech Club. Fair winds, clean commits.</p>
       </div>

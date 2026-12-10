@@ -3,6 +3,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { Navbar } from "@/components/site/Navbar";
 import { Hero } from "@/components/site/Hero";
 import { About } from "@/components/site/About";
+import { Gallery } from "@/components/site/Gallery";
 import { Events } from "@/components/site/Events";
 import { TreasureMap } from "@/components/site/TreasureMap";
 import { Crew } from "@/components/site/Crew";
@@ -33,6 +34,7 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <Gallery />
         <Events />
         <TreasureMap />
         <Crew />
