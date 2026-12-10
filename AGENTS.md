@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Frontend-only site: all content is local dummy data in src/components/site/data.ts; no backend, DB or auth (brief requires it).
+- Single-page site with section anchors in src/routes/index.tsx; sections live in src/components/site/.
+- Palette, fonts and parchment/wood utilities are tokens in src/styles.css; components use only those tokens.
